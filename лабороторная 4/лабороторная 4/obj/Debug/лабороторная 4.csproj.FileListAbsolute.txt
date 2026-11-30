@@ -1,0 +1,10 @@
+D:\меф\лабороторная 4\лабороторная 4\bin\Debug\лабороторная 4.exe.config
+D:\меф\лабороторная 4\лабороторная 4\bin\Debug\лабороторная 4.exe
+D:\меф\лабороторная 4\лабороторная 4\bin\Debug\лабороторная 4.pdb
+D:\меф\лабороторная 4\лабороторная 4\obj\Debug\лабороторная 4.csproj.AssemblyReference.cache
+D:\меф\лабороторная 4\лабороторная 4\obj\Debug\лабороторная_4.Form1.resources
+D:\меф\лабороторная 4\лабороторная 4\obj\Debug\лабороторная_4.Properties.Resources.resources
+D:\меф\лабороторная 4\лабороторная 4\obj\Debug\лабороторная 4.csproj.GenerateResource.cache
+D:\меф\лабороторная 4\лабороторная 4\obj\Debug\лабороторная 4.csproj.CoreCompileInputs.cache
+D:\меф\лабороторная 4\лабороторная 4\obj\Debug\лабороторная 4.exe
+D:\меф\лабороторная 4\лабороторная 4\obj\Debug\лабороторная 4.pdb
