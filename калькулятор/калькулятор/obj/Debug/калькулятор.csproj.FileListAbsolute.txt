@@ -1,0 +1,10 @@
+D:\меф\калькулятор\калькулятор\bin\Debug\калькулятор.exe.config
+D:\меф\калькулятор\калькулятор\bin\Debug\калькулятор.exe
+D:\меф\калькулятор\калькулятор\bin\Debug\калькулятор.pdb
+D:\меф\калькулятор\калькулятор\obj\Debug\калькулятор.csproj.AssemblyReference.cache
+D:\меф\калькулятор\калькулятор\obj\Debug\калькулятор.ColculatorForm.resources
+D:\меф\калькулятор\калькулятор\obj\Debug\калькулятор.Properties.Resources.resources
+D:\меф\калькулятор\калькулятор\obj\Debug\калькулятор.csproj.GenerateResource.cache
+D:\меф\калькулятор\калькулятор\obj\Debug\калькулятор.csproj.CoreCompileInputs.cache
+D:\меф\калькулятор\калькулятор\obj\Debug\калькулятор.exe
+D:\меф\калькулятор\калькулятор\obj\Debug\калькулятор.pdb
