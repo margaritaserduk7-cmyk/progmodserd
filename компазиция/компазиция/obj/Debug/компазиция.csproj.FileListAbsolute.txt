@@ -1,0 +1,10 @@
+D:\меф\компазиция\компазиция\obj\Debug\компазиция.csproj.AssemblyReference.cache
+D:\меф\компазиция\компазиция\obj\Debug\компазиция.Form1.resources
+D:\меф\компазиция\компазиция\obj\Debug\компазиция.Properties.Resources.resources
+D:\меф\компазиция\компазиция\obj\Debug\компазиция.csproj.GenerateResource.cache
+D:\меф\компазиция\компазиция\obj\Debug\компазиция.csproj.CoreCompileInputs.cache
+D:\меф\компазиция\компазиция\bin\Debug\компазиция.exe.config
+D:\меф\компазиция\компазиция\bin\Debug\компазиция.exe
+D:\меф\компазиция\компазиция\bin\Debug\компазиция.pdb
+D:\меф\компазиция\компазиция\obj\Debug\компазиция.exe
+D:\меф\компазиция\компазиция\obj\Debug\компазиция.pdb
