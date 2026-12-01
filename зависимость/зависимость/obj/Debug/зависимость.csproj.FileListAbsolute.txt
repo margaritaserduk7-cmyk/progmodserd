@@ -1,0 +1,10 @@
+D:\меф\зависимость\зависимость\bin\Debug\зависимость.exe.config
+D:\меф\зависимость\зависимость\bin\Debug\зависимость.exe
+D:\меф\зависимость\зависимость\bin\Debug\зависимость.pdb
+D:\меф\зависимость\зависимость\obj\Debug\зависимость.csproj.AssemblyReference.cache
+D:\меф\зависимость\зависимость\obj\Debug\зависимость.Form1.resources
+D:\меф\зависимость\зависимость\obj\Debug\зависимость.Properties.Resources.resources
+D:\меф\зависимость\зависимость\obj\Debug\зависимость.csproj.GenerateResource.cache
+D:\меф\зависимость\зависимость\obj\Debug\зависимость.csproj.CoreCompileInputs.cache
+D:\меф\зависимость\зависимость\obj\Debug\зависимость.exe
+D:\меф\зависимость\зависимость\obj\Debug\зависимость.pdb
