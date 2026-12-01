@@ -1,0 +1,10 @@
+D:\меф\лаба7\лаба7\bin\Debug\лаба7.exe.config
+D:\меф\лаба7\лаба7\bin\Debug\лаба7.exe
+D:\меф\лаба7\лаба7\bin\Debug\лаба7.pdb
+D:\меф\лаба7\лаба7\obj\Debug\лаба7.csproj.AssemblyReference.cache
+D:\меф\лаба7\лаба7\obj\Debug\лаба7.Form1.resources
+D:\меф\лаба7\лаба7\obj\Debug\лаба7.Properties.Resources.resources
+D:\меф\лаба7\лаба7\obj\Debug\лаба7.csproj.GenerateResource.cache
+D:\меф\лаба7\лаба7\obj\Debug\лаба7.csproj.CoreCompileInputs.cache
+D:\меф\лаба7\лаба7\obj\Debug\лаба7.exe
+D:\меф\лаба7\лаба7\obj\Debug\лаба7.pdb
