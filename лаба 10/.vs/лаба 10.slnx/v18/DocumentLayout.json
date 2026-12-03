@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u0430 10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82AB1D94-C1AA-4117-8DD2-AAFF2914F8F7}|\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10.csproj|d:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10\\heroformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82AB1D94-C1AA-4117-8DD2-AAFF2914F8F7}|\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10.csproj|solutionrelative:\u043B\u0430\u0431\u0430 10\\heroformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82AB1D94-C1AA-4117-8DD2-AAFF2914F8F7}|\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10.csproj|d:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82AB1D94-C1AA-4117-8DD2-AAFF2914F8F7}|\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10.csproj|solutionrelative:\u043B\u0430\u0431\u0430 10\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82AB1D94-C1AA-4117-8DD2-AAFF2914F8F7}|\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10.csproj|d:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82AB1D94-C1AA-4117-8DD2-AAFF2914F8F7}|\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10.csproj|solutionrelative:\u043B\u0430\u0431\u0430 10\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82AB1D94-C1AA-4117-8DD2-AAFF2914F8F7}|\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10.csproj|d:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{82AB1D94-C1AA-4117-8DD2-AAFF2914F8F7}|\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10.csproj|solutionrelative:\u043B\u0430\u0431\u0430 10\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HeroFormatter.cs",
+              "DocumentMoniker": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10\\HeroFormatter.cs",
+              "RelativeDocumentMoniker": "\u043B\u0430\u0431\u0430 10\\HeroFormatter.cs",
+              "ToolTip": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10\\HeroFormatter.cs",
+              "RelativeToolTip": "\u043B\u0430\u0431\u0430 10\\HeroFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:37:17.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Hero.cs",
+              "DocumentMoniker": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10\\Hero.cs",
+              "RelativeDocumentMoniker": "\u043B\u0430\u0431\u0430 10\\Hero.cs",
+              "ToolTip": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10\\Hero.cs",
+              "RelativeToolTip": "\u043B\u0430\u0431\u0430 10\\Hero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:37:08.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10\\Form1.cs",
+              "RelativeDocumentMoniker": "\u043B\u0430\u0431\u0430 10\\Form1.cs",
+              "ToolTip": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10\\Form1.cs",
+              "RelativeToolTip": "\u043B\u0430\u0431\u0430 10\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:36:01.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10\\Form1.cs",
+              "RelativeDocumentMoniker": "\u043B\u0430\u0431\u0430 10\\Form1.cs",
+              "ToolTip": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u0430 10\\\u043B\u0430\u0431\u0430 10\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "\u043B\u0430\u0431\u0430 10\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:07:19.273Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
