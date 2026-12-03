@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{185DBF09-E378-4042-B9D7-BDDB3C97297B}|\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011.csproj|d:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{185DBF09-E378-4042-B9D7-BDDB3C97297B}|\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011.csproj|solutionrelative:\u043B\u0430\u0431\u043011\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{185DBF09-E378-4042-B9D7-BDDB3C97297B}|\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011.csproj|d:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{185DBF09-E378-4042-B9D7-BDDB3C97297B}|\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011.csproj|solutionrelative:\u043B\u0430\u0431\u043011\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{185DBF09-E378-4042-B9D7-BDDB3C97297B}|\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011.csproj|d:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{185DBF09-E378-4042-B9D7-BDDB3C97297B}|\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011.csproj|solutionrelative:\u043B\u0430\u0431\u043011\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{185DBF09-E378-4042-B9D7-BDDB3C97297B}|\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011.csproj|d:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\battle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{185DBF09-E378-4042-B9D7-BDDB3C97297B}|\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011.csproj|solutionrelative:\u043B\u0430\u0431\u043011\\battle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{185DBF09-E378-4042-B9D7-BDDB3C97297B}|\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011.csproj|d:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\bow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{185DBF09-E378-4042-B9D7-BDDB3C97297B}|\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011.csproj|solutionrelative:\u043B\u0430\u0431\u043011\\bow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{185DBF09-E378-4042-B9D7-BDDB3C97297B}|\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011.csproj|d:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\sword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{185DBF09-E378-4042-B9D7-BDDB3C97297B}|\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011.csproj|solutionrelative:\u043B\u0430\u0431\u043011\\sword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{185DBF09-E378-4042-B9D7-BDDB3C97297B}|\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011.csproj|d:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{185DBF09-E378-4042-B9D7-BDDB3C97297B}|\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011.csproj|solutionrelative:\u043B\u0430\u0431\u043011\\weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\Staff.cs",
+              "RelativeDocumentMoniker": "\u043B\u0430\u0431\u043011\\Staff.cs",
+              "ToolTip": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\Staff.cs*",
+              "RelativeToolTip": "\u043B\u0430\u0431\u043011\\Staff.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:16:12.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\Form1.cs",
+              "RelativeDocumentMoniker": "\u043B\u0430\u0431\u043011\\Form1.cs",
+              "ToolTip": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\Form1.cs*",
+              "RelativeToolTip": "\u043B\u0430\u0431\u043011\\Form1.cs*",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwCQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:09:19.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Battle.cs",
+              "DocumentMoniker": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\Battle.cs",
+              "RelativeDocumentMoniker": "\u043B\u0430\u0431\u043011\\Battle.cs",
+              "ToolTip": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\Battle.cs",
+              "RelativeToolTip": "\u043B\u0430\u0431\u043011\\Battle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:08:01.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bow.cs",
+              "DocumentMoniker": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\Bow.cs",
+              "RelativeDocumentMoniker": "\u043B\u0430\u0431\u043011\\Bow.cs",
+              "ToolTip": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\Bow.cs",
+              "RelativeToolTip": "\u043B\u0430\u0431\u043011\\Bow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:07:24.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Sword.cs",
+              "DocumentMoniker": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\Sword.cs",
+              "RelativeDocumentMoniker": "\u043B\u0430\u0431\u043011\\Sword.cs",
+              "ToolTip": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\Sword.cs",
+              "RelativeToolTip": "\u043B\u0430\u0431\u043011\\Sword.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:06:44.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Weapon.cs",
+              "DocumentMoniker": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\Weapon.cs",
+              "RelativeDocumentMoniker": "\u043B\u0430\u0431\u043011\\Weapon.cs",
+              "ToolTip": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\Weapon.cs",
+              "RelativeToolTip": "\u043B\u0430\u0431\u043011\\Weapon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:04:02.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\Form1.cs",
+              "RelativeDocumentMoniker": "\u043B\u0430\u0431\u043011\\Form1.cs",
+              "ToolTip": "D:\\\u043C\u0435\u0444\\\u043B\u0430\u0431\u043011\\\u043B\u0430\u0431\u043011\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "RelativeToolTip": "\u043B\u0430\u0431\u043011\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:03:01.482Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
