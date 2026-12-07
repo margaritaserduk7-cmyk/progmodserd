@@ -1,0 +1,10 @@
+D:\меф\лаба 14\лаба 14\bin\Debug\лаба 14.exe.config
+D:\меф\лаба 14\лаба 14\bin\Debug\лаба 14.exe
+D:\меф\лаба 14\лаба 14\bin\Debug\лаба 14.pdb
+D:\меф\лаба 14\лаба 14\obj\Debug\лаба 14.csproj.AssemblyReference.cache
+D:\меф\лаба 14\лаба 14\obj\Debug\лаба_14.Form1.resources
+D:\меф\лаба 14\лаба 14\obj\Debug\лаба_14.Properties.Resources.resources
+D:\меф\лаба 14\лаба 14\obj\Debug\лаба 14.csproj.GenerateResource.cache
+D:\меф\лаба 14\лаба 14\obj\Debug\лаба 14.csproj.CoreCompileInputs.cache
+D:\меф\лаба 14\лаба 14\obj\Debug\лаба 14.exe
+D:\меф\лаба 14\лаба 14\obj\Debug\лаба 14.pdb
